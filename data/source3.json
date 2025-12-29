@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "name": "opinion",
+      "url": "https://dheepakg.github.io//categories/opinion/"
+    },
+    {
+      "id": 2,
+      "name": "observation",
+      "url": "https://dheepakg.github.io//categories/observation/"
+    },
+    {
+      "id": 3,
+      "name": "experience",
+      "url": "https://dheepakg.github.io//categories/experience/"
+    },
+    {
+      "id": 4,
+      "name": "visualization",
+      "url": "https://dheepakg.github.io//categories/visualization/"
+    },
+    {
+      "id": 5,
+      "name": "learning",
+      "url": "https://dheepakg.github.io//categories/learning/"
+    },
+    {
+      "id": 6,
+      "name": "technical",
+      "url": "https://dheepakg.github.io//categories/technical/"
+    },
+    {
+      "id": 7,
+      "name": "meta",
+      "url": "https://dheepakg.github.io//categories/meta/"
+    },
+    {
+      "id": 8,
+      "name": "review",
+      "url": "https://dheepakg.github.io//categories/review/"
+    },
+    {
+      "id": 9,
+      "name": "side-project",
+      "url": "https://dheepakg.github.io//categories/side-project/"
+    },
+    {
+      "id": 10,
+      "name": "event",
+      "url": "https://dheepakg.github.io//categories/event/"
+    },
+    {
+      "id" : 11,
+      "name": "thoughts",
+      "url": "https://dheepakg.github.io//categories/thoughts/"
+    },
+    {
+      "id" : 12,
+      "name": "how-to",
+      "url": "https://dheepakg.github.io//categories/how-to/"
+    }
+
+  ],
+  "links": [
+
+    {
+      "source": 1,
+      "target": 2
+    },
+    {
+      "source": 1,
+      "target": 5
+    },
+    {
+      "source": 1,
+      "target": 6
+    },
+
+    {
+      "source": 2,
+      "target": 3
+    },
+            {
+      "source": 2,
+      "target": 7
+    }
+    ,
+
+    {
+      "source": 3,
+      "target": 4
+    },
+     {
+      "source": 8,
+      "target": 3
+    }
+    ,
+    {
+      "source": 4,
+      "target": 5
+    }
+    ,
+
+    {
+      "source": 4,
+      "target": 9
+    },
+    {
+      "source": 5,
+      "target": 10
+    }
+  ]
+}

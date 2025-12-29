@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "name": "opinion",
+      "type": "category",
+      "id": 1
+    },
+    {
+      "name": "birthday",
+      "type": "tags",
+      "id": 2
+    },
+    {
+      "name": "personal",
+      "type": "tags",
+      "id": 3
+    },
+    {
+      "name": "behaviour",
+      "type": "tags",
+      "id": 4
+    },
+    {
+     "name": "How I look at the Birthday",
+      "type": "post",
+      "id": 5 
+    },
+    {
+     "name": "visualization",
+      "type": "category",
+      "id": 6 
+    },
+    {
+     "name": "How I look at the Birthday",
+      "type": "post",
+      "id": 5 
+    },
+    {
+     "name": "visual",
+      "type": "tags",
+      "id": 6 
+    },
+    {
+      "name": "network-diagram",
+      "type": "tags",
+      "id": 7 
+    },
+    {
+     "name": "Redoing Obsidian's Graph View on the blog",
+      "type": "post",
+      "id": 8 
+    }
+   ],
+  "links": [
+
+    {
+      "source": 1,
+      "target": 2
+    },
+    {
+      "source": 1,
+      "target": 5
+    },
+    {
+      "source": 1,
+      "target": 6
+    },
+
+    {
+      "source": 2,
+      "target": 3
+    },
+            {
+      "source": 2,
+      "target": 7
+    }
+    ,
+
+    {
+      "source": 3,
+      "target": 4
+    },
+     {
+      "source": 8,
+      "target": 3
+    }
+    ,
+    {
+      "source": 4,
+      "target": 5
+    }
+    ,
+
+    {
+      "source": 4,
+      "target": 9
+    },
+    {
+      "source": 5,
+      "target": 10
+    }
+  ]
+}
